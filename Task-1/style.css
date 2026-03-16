@@ -1,0 +1,177 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+}
+
+/* Navbar */
+
+header{
+background:#222;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+
+.logo{
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin-left:25px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:16px;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#00adb5;
+}
+
+/* Hero Section */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(90deg,#00adb5,#0077b6);
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#0077b6;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#333;
+color:white;
+}
+
+/* Sections */
+
+section{
+padding:60px 40px;
+text-align:center;
+}
+
+section h2{
+margin-bottom:20px;
+font-size:30px;
+}
+
+/* Projects */
+
+.project-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.project-card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+/* Contact */
+
+#contact p{
+font-size:18px;
+margin:10px;
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+/* Mobile Menu */
+
+.burger{
+display:none;
+flex-direction:column;
+cursor:pointer;
+}
+
+.burger div{
+width:25px;
+height:3px;
+background:white;
+margin:4px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+flex-direction:column;
+background:#222;
+position:absolute;
+top:60px;
+right:0;
+width:200px;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.burger{
+display:flex;
+}
+
+}
